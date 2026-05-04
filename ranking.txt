@@ -1,0 +1,5 @@
+Miguel;2300;217
+Edecio;140;70
+Edecio;0;61
+Edecio;0;73
+Edecio;0;65
